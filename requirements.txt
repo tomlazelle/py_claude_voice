@@ -1,0 +1,8 @@
+anthropic
+openai
+sounddevice
+soundfile
+numpy
+python-dotenv
+twilio
+flask
